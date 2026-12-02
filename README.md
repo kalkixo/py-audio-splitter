@@ -19,7 +19,8 @@ A lightweight Python utility for Windows that captures system audio and broadcas
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com
+   git clone https://github.com/kalkixo/py-audio-splitter.git
+
    cd py-audio-splitter
    ```
 
@@ -40,7 +41,7 @@ A lightweight Python utility for Windows that captures system audio and broadcas
 1. Pair and connect all target Bluetooth speakers in **Windows Settings > Bluetooth & devices**.
 2. Run the script:
    ```bash
-   python main.py
+   python audioSplitter.py
    ```
 3. Select your primary audio input/loopback source and choose the output speakers you want to stream to.
 
